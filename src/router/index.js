@@ -6,6 +6,11 @@ const routes = [
     path: '/',
     name: 'options',
     component: CurrencyView
+  },
+  {
+    path: '/composition',
+    name: 'composition',
+    component: () => import('../views/CurrencyCompositionView.vue')
   }
 ]
 
