@@ -21,9 +21,6 @@ cd ExchRate
 # Installer les dépendances
 npm install
 
-# Créer le fichier de configuration (ne jamais commiter ce fichier)
-echo "VITE_API_KEY=ta_clé_ici" > .env.local
-
 # Lancer le serveur de développement
 npm run serve
 
